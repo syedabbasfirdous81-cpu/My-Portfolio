@@ -6,9 +6,11 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          I enjoy building backend systems that solve real problems — not just
+          tutorial projects. I’m a backend-focused developer currently pursuing
+          a BCA degree, working primarily with Node.js, Express.js, MongoDB, and
+          JavaScript. My focus is on building scalable APIs, secure
+          authentication systems, and data-driven web applications.
         </p>
       </div>
     </div>
